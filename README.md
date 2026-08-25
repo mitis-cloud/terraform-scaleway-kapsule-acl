@@ -76,7 +76,7 @@ scw k8s acl add cluster-id=<uuid> acls.0.ip=<your-cidr>
 
 | Name | Version |
 |------|---------|
-| scaleway | 2.81.0 |
+| scaleway | >= 2.81, < 3.0 |
 
 ## Resources
 
